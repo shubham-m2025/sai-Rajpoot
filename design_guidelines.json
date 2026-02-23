@@ -1,0 +1,164 @@
+{
+  "design_system": {
+    "identity": {
+      "brand_name": "Sai Rajput Sweet & Restaurant",
+      "tagline": "Pure Desi Ghee Sweets & Delicious Food",
+      "tone": "Royal, Authentic, Warm, Appetizing",
+      "theme_mode": "light",
+      "description": "A premium Indian sweet shop and restaurant blending royal heritage with modern convenience. The design should evoke the richness of Desi Ghee and the warmth of Indian hospitality."
+    },
+    "typography": {
+      "font_family": {
+        "heading": "Rozha One, serif",
+        "body": "Lato, sans-serif",
+        "accent": "Great Vibes, cursive"
+      },
+      "scale": {
+        "h1": "text-5xl md:text-7xl font-bold tracking-tight",
+        "h2": "text-4xl md:text-5xl font-semibold",
+        "h3": "text-2xl md:text-3xl font-medium",
+        "body_lg": "text-lg leading-relaxed",
+        "body_base": "text-base leading-relaxed"
+      },
+      "imports": [
+        "https://fonts.googleapis.com/css2?family=Rozha+One&family=Lato:wght@300;400;700&family=Great+Vibes&display=swap"
+      ]
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#D9381E",
+          "hover": "#B91C1C",
+          "foreground": "#FFFFFF",
+          "description": "Royal Saffron/Red - Appetizing and Auspicious"
+        },
+        "secondary": {
+          "DEFAULT": "#FFC107",
+          "hover": "#D4AF37",
+          "foreground": "#4A1C17",
+          "description": "Desi Ghee Gold - Premium and Rich"
+        },
+        "background": {
+          "DEFAULT": "#FFF8F0",
+          "paper": "#FFFFFF",
+          "dark": "#2D1B1B"
+        },
+        "text": {
+          "primary": "#4A1C17",
+          "secondary": "#8B5E3C",
+          "muted": "#D6C0B3"
+        },
+        "accent": {
+          "green": "#4CAF50",
+          "red": "#E53935"
+        }
+      },
+      "gradients": {
+        "royal_gold": "linear-gradient(135deg, #FFC107 0%, #D4AF37 100%)",
+        "spicy_red": "linear-gradient(135deg, #D9381E 0%, #B91C1C 100%)",
+        "cream_texture": "radial-gradient(circle at center, #FFF8F0 0%, #F5E6D3 100%)"
+      }
+    },
+    "spacing": {
+      "container": "container mx-auto px-4 md:px-6 lg:px-8",
+      "section_padding": "py-16 md:py-24",
+      "gap_default": "gap-6 md:gap-8"
+    },
+    "visual_enhancers": {
+      "border_radius": {
+        "sm": "rounded-sm",
+        "md": "rounded-md",
+        "lg": "rounded-xl",
+        "full": "rounded-full"
+      },
+      "shadows": {
+        "card": "0 4px 20px -2px rgba(217, 56, 30, 0.1)",
+        "hover": "0 10px 30px -4px rgba(217, 56, 30, 0.2)",
+        "gold_glow": "0 0 15px rgba(255, 193, 7, 0.4)"
+      },
+      "patterns": {
+        "mandala_overlay": "url(\"data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d9381e' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E\")"
+      }
+    }
+  },
+  "layout_strategies": {
+    "grid_system": {
+      "menu_grid": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6",
+      "bento_hero": "grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 min-h-[600px]",
+      "feature_section": "grid grid-cols-1 md:grid-cols-2 gap-12 items-center"
+    },
+    "containers": {
+      "card": "bg-white rounded-xl shadow-card border border-[#F5E6D3] overflow-hidden hover:shadow-hover transition-all duration-300",
+      "glass_header": "backdrop-blur-md bg-white/80 border-b border-[#F5E6D3] sticky top-0 z-50"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#D9381E] text-white px-8 py-3 rounded-full font-bold hover:bg-[#B91C1C] transition-colors shadow-lg hover:shadow-xl active:scale-95",
+      "secondary": "bg-[#FFC107] text-[#4A1C17] px-8 py-3 rounded-full font-bold hover:bg-[#D4AF37] transition-colors",
+      "outline": "border-2 border-[#D9381E] text-[#D9381E] px-8 py-3 rounded-full font-bold hover:bg-[#D9381E] hover:text-white transition-colors"
+    },
+    "cards": {
+      "menu_item": "group relative bg-white rounded-2xl shadow-sm hover:shadow-md border border-orange-100 transition-all overflow-hidden",
+      "feature": "p-8 rounded-2xl bg-[#FFF8F0] border-2 border-transparent hover:border-[#FFC107] transition-colors text-center"
+    },
+    "navigation": {
+      "wrapper": "fixed w-full top-0 z-50 transition-all duration-300",
+      "link": "text-[#4A1C17] font-medium hover:text-[#D9381E] transition-colors relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-[#D9381E] hover:after:w-full after:transition-all"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_banner": "https://images.pexels.com/photos/29850004/pexels-photo-29850004.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "about_us": "https://images.pexels.com/photos/8887020/pexels-photo-8887020.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "menu_sweets": "https://images.unsplash.com/photo-1695568181363-af5c78f4d059?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHw0fHxpbmRpYW4lMjBzd2VldHMlMjBtaXRoYWklMjBsYWRkdSUyMGphbGViaSUyMGJhcmZpJTIwcmFzZ3VsbGF8ZW58MHx8fHwxNzcxODE4OTEwfDA&ixlib=rb-4.1.0&q=85",
+      "menu_jalebi": "https://images.unsplash.com/photo-1760263215450-b13943da7e17?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHw0fHxkZWxpY2lvdXMlMjBwYW5lZXIlMjBzYWJqaSUyMGJpcnlhbmklMjB0aGFsaSUyMGJ1cmdlciUyMHBpenphfGVufDB8fHx8MTc3MTgxODkyNHww&ixlib=rb-4.1.0&q=85",
+      "menu_thali": "https://images.pexels.com/photos/8818667/pexels-photo-8818667.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "placeholder_food": "https://images.unsplash.com/photo-1736239093054-cad840ebea0e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwxfHxkZWxpY2lvdXMlMjBwYW5lZXIlMjBzYWJqaSUyMGJpcnlhbmklMjB0aGFsaSUyMGJ1cmdlciUyMHBpenphfGVufDB8fHx8MTc3MTgxODkyNHww&ixlib=rb-4.1.0&q=85"
+    },
+    "icons": "Use 'lucide-react' for UI icons (ShoppingBag, Menu, Phone, MapPin, User). Use 'react-icons/fa' for social icons (FaWhatsapp, FaInstagram)."
+  },
+  "animation": {
+    "library": "framer-motion",
+    "presets": {
+      "fade_in_up": {
+        "initial": { "opacity": 0, "y": 20 },
+        "whileInView": { "opacity": 1, "y": 0 },
+        "viewport": { "once": true },
+        "transition": { "duration": 0.5 }
+      },
+      "stagger_container": {
+        "hidden": { "opacity": 0 },
+        "show": {
+          "opacity": 1,
+          "transition": { "staggerChildren": 0.1 }
+        }
+      },
+      "hover_scale": {
+        "whileHover": { "scale": 1.02 },
+        "whileTap": { "scale": 0.98 }
+      }
+    }
+  },
+  "universal_guidelines": [
+    "Do not use generic 'Inter' font. Use 'Rozha One' for headings to give the Indian Royal feel.",
+    "Use the specified 'Cream' background (#FFF8F0) instead of pure white to create warmth.",
+    "Implement a 'WhatsApp Order' button that floats on the bottom right of the screen for mobile users.",
+    "Ensure all buttons have a subtle 'Gold Glow' shadow as defined in visual_enhancers.",
+    "Do not use gradients for text. Keep text high contrast and readable.",
+    "For the 'Admin Panel', switch to a cleaner, denser layout but keep the primary brand colors for the header/sidebar.",
+    "Images must have 'alt' tags for accessibility.",
+    "Use 'sonner' for toast notifications (e.g., 'Added to cart')."
+  ],
+  "instructions_to_main_agent": [
+    "1. Setup Tailwind config with the custom colors (primary, secondary, background) and fonts (Rozha One, Lato).",
+    "2. Create a 'Layout' component that wraps pages with the Navbar and Footer.",
+    "3. Build the 'Home' page with a Hero section using the Bento grid or a large banner with the tagline.",
+    "4. Implement the 'Menu' page with category filters (Sweets, Food, Fast Food). Use the 'menu_grid' system.",
+    "5. Create the 'Cart' context to manage orders.",
+    "6. Build the 'Contact' page with the provided phone (7376953597) and address (Bhadohi).",
+    "7. Implement the 'Admin' panel with a simple login (mock auth is fine if backend not ready) to manage menu items.",
+    "8. Ensure the 'WhatsApp' button opens 'https://wa.me/917376953597'.",
+    "9. Use the provided image URLs. If a specific sweet image is missing, use the 'menu_sweets' or 'placeholder_food' image."
+  ]
+}
